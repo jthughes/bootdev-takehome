@@ -51,4 +51,4 @@ print(list(enumerate(colors)))
 ## Assignment
 The Fantasy Quest leaderboards currently displays the top ten ranked players in order but does not list the leaderboard position next to the usernames. Let's fix that!
 
-**Complete the ``get_leaderboard_rank`` function.** It takes a list of usernames sorted from highest ranked to lowest ranked, and returns a list of tuples. The tuples should contain the leaderboard position of the player (starting from 1) and the player's username.
+**Complete the ``get_leaderboard_rank`` function.** It takes a list of usernames sorted from highest ranked to lowest ranked, and returns a list of tuples. The tuples should contain the leaderboard position of the player (starting from 1) and the player's username. If there are no usernames in the provided list, return ``None`` instead.
